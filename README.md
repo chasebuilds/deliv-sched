@@ -245,6 +245,11 @@ The suite checks every hard rule on every schedule it produces (including 60 see
 - Not affiliated with, or modeled on, any WMS, yard management or dock-scheduling vendor.
 - This is a planning model for exploration, not operational, legal or contractual advice.
 
+## Related projects
+
+- [route-opt](https://github.com/chasebuilds/route-opt): multi-vehicle routing with time windows
+- [sched-solve](https://github.com/chasebuilds/sched-solve): staff shift scheduler
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
