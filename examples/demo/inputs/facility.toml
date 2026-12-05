@@ -1,0 +1,32 @@
+# Synthetic demo facility. Every name and number here is made up.
+[facility]
+name = "Example Distribution Center (fictional)"
+date = "2026-03-02"
+holidays = ["2026-01-01", "2026-05-25", "2026-07-04", "2026-09-07", "2026-11-26", "2026-12-25"]
+
+[rules]
+min_gap_minutes = 15
+max_concurrent_unloads = 6
+slot_minutes = 15
+last_start = "19:30"
+checkin_minutes = 15
+risk_margin_minutes = 30
+
+[labor]
+pallet_setup_minutes = 15
+minutes_per_pallet = 2.5
+floor_setup_minutes = 20
+floor_minutes_per_100_cases = 4.0
+reefer_extra_minutes = 10
+
+[[labor.shifts]]
+name = "day"
+start = "06:00"
+end = "14:00"
+crews = 5
+
+[[labor.shifts]]
+name = "swing"
+start = "14:00"
+end = "22:00"
+crews = 4

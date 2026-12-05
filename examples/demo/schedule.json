@@ -1,0 +1,1999 @@
+{
+  "facility": {
+    "name": "Example Distribution Center (fictional)",
+    "date": "2026-03-02",
+    "holiday": false
+  },
+  "summary": {
+    "requests": 60,
+    "scheduled": 45,
+    "unscheduled": 15,
+    "scheduled_by_priority": {
+      "1": 12,
+      "2": 22,
+      "3": 11
+    },
+    "requested_by_priority": {
+      "1": 14,
+      "2": 28,
+      "3": 18
+    },
+    "detention_total": "946.16",
+    "risk_counts": {
+      "likely": 17,
+      "at_risk": 13,
+      "ok": 15
+    },
+    "last_end": "20:22",
+    "door_utilization_pct": 42.1,
+    "local_search_moves": {
+      "insert": 1,
+      "bump": 4,
+      "shift": 0,
+      "swap": 3
+    },
+    "objective": [
+      -12,
+      -22,
+      -11,
+      94616,
+      1222,
+      35236
+    ]
+  },
+  "appointments": [
+    {
+      "po": "PO-48150",
+      "carrier": "Fictional Freightways",
+      "door": "D01",
+      "start": "06:00",
+      "end": "07:18",
+      "unload_minutes": 78,
+      "priority": 2,
+      "unload_math": "palletized: setup 15 + ceil(25 pallets x 2.5 min) 63 = 78 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 93,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "at_risk",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 78 = 93 min; free time 120 min, 27 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48129",
+      "carrier": "Imaginary Express",
+      "door": "D01",
+      "start": "08:00",
+      "end": "08:35",
+      "unload_minutes": 35,
+      "priority": 3,
+      "unload_math": "palletized: setup 15 + ceil(8 pallets x 2.5 min) 20 = 35 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 50,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "ok",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 35 = 50 min; free time 120 min, 70 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48130",
+      "carrier": "Testbed Trucking",
+      "door": "D01",
+      "start": "09:30",
+      "end": "10:05",
+      "unload_minutes": 35,
+      "priority": 1,
+      "unload_math": "palletized: setup 15 + ceil(8 pallets x 2.5 min) 20 = 35 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 50,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "at_risk",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 35 = 50 min; free time 60 min, 10 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48148",
+      "carrier": "Fictional Freightways",
+      "door": "D01",
+      "start": "10:30",
+      "end": "11:53",
+      "unload_minutes": 83,
+      "priority": 2,
+      "unload_math": "palletized: setup 15 + ceil(27 pallets x 2.5 min) 68 = 83 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 98,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "at_risk",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 83 = 98 min; free time 120 min, 22 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48144",
+      "carrier": "Notreal Logistics",
+      "door": "D01",
+      "start": "14:00",
+      "end": "15:25",
+      "unload_minutes": 85,
+      "priority": 1,
+      "unload_math": "palletized: setup 15 + ceil(28 pallets x 2.5 min) 70 = 85 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 100,
+      "detention_minutes": 10,
+      "detention_cost": "13.33",
+      "risk": "likely",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 85 = 100 min; over free time 90 = 10 min; cost = 10/60 h x $80.00/h = $13.33"
+    },
+    {
+      "po": "PO-48139",
+      "carrier": "Mock Motor Lines",
+      "door": "D01",
+      "start": "15:45",
+      "end": "16:28",
+      "unload_minutes": 43,
+      "priority": 2,
+      "unload_math": "palletized: setup 15 + ceil(11 pallets x 2.5 min) 28 = 43 min",
+      "wait_minutes": 105,
+      "dwell_minutes": 163,
+      "detention_minutes": 43,
+      "detention_cost": "43.00",
+      "risk": "likely",
+      "detention_math": "dwell = check-in 15 + wait 105 + unload 43 = 163 min; over free time 120 = 43 min; cost = 43/60 h x $60.00/h = $43.00"
+    },
+    {
+      "po": "PO-48145",
+      "carrier": "Testbed Trucking",
+      "door": "D01",
+      "start": "16:45",
+      "end": "17:50",
+      "unload_minutes": 65,
+      "priority": 2,
+      "unload_math": "palletized: setup 15 + ceil(20 pallets x 2.5 min) 50 = 65 min",
+      "wait_minutes": 15,
+      "dwell_minutes": 95,
+      "detention_minutes": 35,
+      "detention_cost": "52.50",
+      "risk": "likely",
+      "detention_math": "dwell = check-in 15 + wait 15 + unload 65 = 95 min; over free time 60 = 35 min; cost = 35/60 h x $90.00/h = $52.50"
+    },
+    {
+      "po": "PO-48137",
+      "carrier": "Mock Motor Lines",
+      "door": "D01",
+      "start": "18:45",
+      "end": "20:00",
+      "unload_minutes": 75,
+      "priority": 3,
+      "unload_math": "palletized: setup 15 + ceil(24 pallets x 2.5 min) 60 = 75 min",
+      "wait_minutes": 195,
+      "dwell_minutes": 285,
+      "detention_minutes": 165,
+      "detention_cost": "165.00",
+      "risk": "likely",
+      "detention_math": "dwell = check-in 15 + wait 195 + unload 75 = 285 min; over free time 120 = 165 min; cost = 165/60 h x $60.00/h = $165.00"
+    },
+    {
+      "po": "PO-48140",
+      "carrier": "Notreal Logistics",
+      "door": "D02",
+      "start": "06:00",
+      "end": "06:55",
+      "unload_minutes": 55,
+      "priority": 2,
+      "unload_math": "palletized: setup 15 + ceil(16 pallets x 2.5 min) 40 = 55 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 70,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "at_risk",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 55 = 70 min; free time 90 min, 20 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48124",
+      "carrier": "Notreal Logistics",
+      "door": "D02",
+      "start": "07:15",
+      "end": "08:23",
+      "unload_minutes": 68,
+      "priority": 3,
+      "unload_math": "palletized: setup 15 + ceil(21 pallets x 2.5 min) 53 = 68 min",
+      "wait_minutes": 45,
+      "dwell_minutes": 128,
+      "detention_minutes": 38,
+      "detention_cost": "50.67",
+      "risk": "likely",
+      "detention_math": "dwell = check-in 15 + wait 45 + unload 68 = 128 min; over free time 90 = 38 min; cost = 38/60 h x $80.00/h = $50.67"
+    },
+    {
+      "po": "PO-48107",
+      "carrier": "Notreal Logistics",
+      "door": "D02",
+      "start": "09:30",
+      "end": "10:45",
+      "unload_minutes": 75,
+      "priority": 1,
+      "unload_math": "palletized: setup 15 + ceil(24 pallets x 2.5 min) 60 = 75 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 90,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "at_risk",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 75 = 90 min; free time 90 min, 0 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48151",
+      "carrier": "Acme Example Freight",
+      "door": "D02",
+      "start": "11:00",
+      "end": "12:15",
+      "unload_minutes": 75,
+      "priority": 3,
+      "unload_math": "palletized: setup 15 + ceil(24 pallets x 2.5 min) 60 = 75 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 90,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "ok",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 75 = 90 min; free time 120 min, 30 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48136",
+      "carrier": "Demo Linehaul",
+      "door": "D02",
+      "start": "13:30",
+      "end": "14:15",
+      "unload_minutes": 45,
+      "priority": 2,
+      "unload_math": "palletized: setup 15 + ceil(12 pallets x 2.5 min) 30 = 45 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 60,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "ok",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 45 = 60 min; free time 120 min, 60 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48110",
+      "carrier": "Imaginary Express",
+      "door": "D02",
+      "start": "15:30",
+      "end": "16:45",
+      "unload_minutes": 75,
+      "priority": 1,
+      "unload_math": "palletized: setup 15 + ceil(24 pallets x 2.5 min) 60 = 75 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 90,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "ok",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 75 = 90 min; free time 120 min, 30 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48115",
+      "carrier": "Acme Example Freight",
+      "door": "D02",
+      "start": "17:00",
+      "end": "18:30",
+      "unload_minutes": 90,
+      "priority": 2,
+      "unload_math": "palletized: setup 15 + ceil(30 pallets x 2.5 min) 75 = 90 min",
+      "wait_minutes": 60,
+      "dwell_minutes": 165,
+      "detention_minutes": 45,
+      "detention_cost": "56.25",
+      "risk": "likely",
+      "detention_math": "dwell = check-in 15 + wait 60 + unload 90 = 165 min; over free time 120 = 45 min; cost = 45/60 h x $75.00/h = $56.25"
+    },
+    {
+      "po": "PO-48128",
+      "carrier": "Testbed Trucking",
+      "door": "D03",
+      "start": "07:00",
+      "end": "08:00",
+      "unload_minutes": 60,
+      "priority": 2,
+      "unload_math": "palletized: setup 15 + ceil(18 pallets x 2.5 min) 45 = 60 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 75,
+      "detention_minutes": 15,
+      "detention_cost": "22.50",
+      "risk": "likely",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 60 = 75 min; over free time 60 = 15 min; cost = 15/60 h x $90.00/h = $22.50"
+    },
+    {
+      "po": "PO-48125",
+      "carrier": "Fictional Freightways",
+      "door": "D03",
+      "start": "10:00",
+      "end": "11:15",
+      "unload_minutes": 75,
+      "priority": 2,
+      "unload_math": "palletized: setup 15 + ceil(24 pallets x 2.5 min) 60 = 75 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 90,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "ok",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 75 = 90 min; free time 120 min, 30 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48123",
+      "carrier": "Mock Motor Lines",
+      "door": "D03",
+      "start": "11:45",
+      "end": "12:58",
+      "unload_minutes": 73,
+      "priority": 3,
+      "unload_math": "palletized: setup 15 + ceil(23 pallets x 2.5 min) 58 = 73 min",
+      "wait_minutes": 15,
+      "dwell_minutes": 103,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "at_risk",
+      "detention_math": "dwell = check-in 15 + wait 15 + unload 73 = 103 min; free time 120 min, 17 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48103",
+      "carrier": "Imaginary Express",
+      "door": "D03",
+      "start": "15:30",
+      "end": "16:55",
+      "unload_minutes": 85,
+      "priority": 2,
+      "unload_math": "palletized: setup 15 + ceil(28 pallets x 2.5 min) 70 = 85 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 100,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "at_risk",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 85 = 100 min; free time 120 min, 20 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48134",
+      "carrier": "Imaginary Express",
+      "door": "D03",
+      "start": "17:45",
+      "end": "19:00",
+      "unload_minutes": 75,
+      "priority": 3,
+      "unload_math": "palletized: setup 15 + ceil(24 pallets x 2.5 min) 60 = 75 min",
+      "wait_minutes": 105,
+      "dwell_minutes": 195,
+      "detention_minutes": 75,
+      "detention_cost": "87.50",
+      "risk": "likely",
+      "detention_math": "dwell = check-in 15 + wait 105 + unload 75 = 195 min; over free time 120 = 75 min; cost = 75/60 h x $70.00/h = $87.50"
+    },
+    {
+      "po": "PO-48117",
+      "carrier": "Fictional Freightways",
+      "door": "D04",
+      "start": "06:00",
+      "end": "07:13",
+      "unload_minutes": 73,
+      "priority": 3,
+      "unload_math": "palletized: setup 15 + ceil(23 pallets x 2.5 min) 58 = 73 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 88,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "ok",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 73 = 88 min; free time 120 min, 32 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48102",
+      "carrier": "Fictional Freightways",
+      "door": "D04",
+      "start": "10:15",
+      "end": "10:53",
+      "unload_minutes": 38,
+      "priority": 2,
+      "unload_math": "palletized: setup 15 + ceil(9 pallets x 2.5 min) 23 = 38 min",
+      "wait_minutes": 45,
+      "dwell_minutes": 98,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "at_risk",
+      "detention_math": "dwell = check-in 15 + wait 45 + unload 38 = 98 min; free time 120 min, 22 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48146",
+      "carrier": "Fictional Freightways",
+      "door": "D04",
+      "start": "13:00",
+      "end": "13:44",
+      "unload_minutes": 44,
+      "priority": 1,
+      "unload_math": "floor-loaded: setup 20 + ceil(600 cases x 4.0 min / 100) 24 = 44 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 59,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "ok",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 44 = 59 min; free time 120 min, 61 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48119",
+      "carrier": "Mock Motor Lines",
+      "door": "D04",
+      "start": "14:30",
+      "end": "15:34",
+      "unload_minutes": 64,
+      "priority": 1,
+      "unload_math": "floor-loaded: setup 20 + ceil(1100 cases x 4.0 min / 100) 44 = 64 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 79,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "ok",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 64 = 79 min; free time 120 min, 41 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48104",
+      "carrier": "Testbed Trucking",
+      "door": "D04",
+      "start": "16:30",
+      "end": "17:38",
+      "unload_minutes": 68,
+      "priority": 2,
+      "unload_math": "floor-loaded: setup 20 + ceil(1200 cases x 4.0 min / 100) 48 = 68 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 83,
+      "detention_minutes": 23,
+      "detention_cost": "34.50",
+      "risk": "likely",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 68 = 83 min; over free time 60 = 23 min; cost = 23/60 h x $90.00/h = $34.50"
+    },
+    {
+      "po": "PO-48131",
+      "carrier": "Fictional Freightways",
+      "door": "D04",
+      "start": "18:30",
+      "end": "20:22",
+      "unload_minutes": 112,
+      "priority": 2,
+      "unload_math": "floor-loaded: setup 20 + ceil(2300 cases x 4.0 min / 100) 92 = 112 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 127,
+      "detention_minutes": 7,
+      "detention_cost": "7.58",
+      "risk": "likely",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 112 = 127 min; over free time 120 = 7 min; cost = 7/60 h x $65.00/h = $7.58"
+    },
+    {
+      "po": "PO-48120",
+      "carrier": "Imaginary Express",
+      "door": "D05",
+      "start": "13:30",
+      "end": "15:26",
+      "unload_minutes": 116,
+      "priority": 1,
+      "unload_math": "floor-loaded: setup 20 + ceil(2400 cases x 4.0 min / 100) 96 = 116 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 131,
+      "detention_minutes": 11,
+      "detention_cost": "12.83",
+      "risk": "likely",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 116 = 131 min; over free time 120 = 11 min; cost = 11/60 h x $70.00/h = $12.83"
+    },
+    {
+      "po": "PO-48101",
+      "carrier": "Acme Example Freight",
+      "door": "D06",
+      "start": "06:00",
+      "end": "07:05",
+      "unload_minutes": 65,
+      "priority": 3,
+      "unload_math": "palletized: setup 15 + ceil(16 pallets x 2.5 min) 40 + reefer check 10 = 65 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 80,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "ok",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 65 = 80 min; free time 120 min, 40 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48154",
+      "carrier": "Sample Cold Chain",
+      "door": "D06",
+      "start": "07:30",
+      "end": "08:15",
+      "unload_minutes": 45,
+      "priority": 2,
+      "unload_math": "palletized: setup 15 + ceil(8 pallets x 2.5 min) 20 + reefer check 10 = 45 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 60,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "ok",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 45 = 60 min; free time 90 min, 30 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48126",
+      "carrier": "Acme Example Freight",
+      "door": "D06",
+      "start": "08:30",
+      "end": "09:28",
+      "unload_minutes": 58,
+      "priority": 1,
+      "unload_math": "palletized: setup 15 + ceil(13 pallets x 2.5 min) 33 + reefer check 10 = 58 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 73,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "ok",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 58 = 73 min; free time 120 min, 47 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48121",
+      "carrier": "Sample Cold Chain",
+      "door": "D06",
+      "start": "11:00",
+      "end": "12:35",
+      "unload_minutes": 95,
+      "priority": 2,
+      "unload_math": "palletized: setup 15 + ceil(28 pallets x 2.5 min) 70 + reefer check 10 = 95 min",
+      "wait_minutes": 60,
+      "dwell_minutes": 170,
+      "detention_minutes": 80,
+      "detention_cost": "126.67",
+      "risk": "likely",
+      "detention_math": "dwell = check-in 15 + wait 60 + unload 95 = 170 min; over free time 90 = 80 min; cost = 80/60 h x $95.00/h = $126.67"
+    },
+    {
+      "po": "PO-48118",
+      "carrier": "Fictional Freightways",
+      "door": "D06",
+      "start": "14:00",
+      "end": "15:13",
+      "unload_minutes": 73,
+      "priority": 2,
+      "unload_math": "palletized: setup 15 + ceil(19 pallets x 2.5 min) 48 + reefer check 10 = 73 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 88,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "ok",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 73 = 88 min; free time 120 min, 32 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48143",
+      "carrier": "Sample Cold Chain",
+      "door": "D06",
+      "start": "15:30",
+      "end": "16:50",
+      "unload_minutes": 80,
+      "priority": 1,
+      "unload_math": "palletized: setup 15 + ceil(22 pallets x 2.5 min) 55 + reefer check 10 = 80 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 95,
+      "detention_minutes": 5,
+      "detention_cost": "7.92",
+      "risk": "likely",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 80 = 95 min; over free time 90 = 5 min; cost = 5/60 h x $95.00/h = $7.92"
+    },
+    {
+      "po": "PO-48135",
+      "carrier": "Notreal Logistics",
+      "door": "D06",
+      "start": "18:00",
+      "end": "18:45",
+      "unload_minutes": 45,
+      "priority": 2,
+      "unload_math": "palletized: setup 15 + ceil(8 pallets x 2.5 min) 20 + reefer check 10 = 45 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 60,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "ok",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 45 = 60 min; free time 90 min, 30 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48142",
+      "carrier": "Demo Linehaul",
+      "door": "D07",
+      "start": "07:30",
+      "end": "08:23",
+      "unload_minutes": 53,
+      "priority": 2,
+      "unload_math": "palletized: setup 15 + ceil(11 pallets x 2.5 min) 28 + reefer check 10 = 53 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 68,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "ok",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 53 = 68 min; free time 120 min, 52 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48108",
+      "carrier": "Sample Cold Chain",
+      "door": "D07",
+      "start": "09:00",
+      "end": "10:25",
+      "unload_minutes": 85,
+      "priority": 1,
+      "unload_math": "palletized: setup 15 + ceil(24 pallets x 2.5 min) 60 + reefer check 10 = 85 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 100,
+      "detention_minutes": 10,
+      "detention_cost": "15.83",
+      "risk": "likely",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 85 = 100 min; over free time 90 = 10 min; cost = 10/60 h x $95.00/h = $15.83"
+    },
+    {
+      "po": "PO-48114",
+      "carrier": "Mock Motor Lines",
+      "door": "D07",
+      "start": "10:45",
+      "end": "11:38",
+      "unload_minutes": 53,
+      "priority": 2,
+      "unload_math": "palletized: setup 15 + ceil(11 pallets x 2.5 min) 28 + reefer check 10 = 53 min",
+      "wait_minutes": 195,
+      "dwell_minutes": 263,
+      "detention_minutes": 143,
+      "detention_cost": "143.00",
+      "risk": "likely",
+      "detention_math": "dwell = check-in 15 + wait 195 + unload 53 = 263 min; over free time 120 = 143 min; cost = 143/60 h x $60.00/h = $143.00"
+    },
+    {
+      "po": "PO-48153",
+      "carrier": "Sample Cold Chain",
+      "door": "D07",
+      "start": "12:00",
+      "end": "13:03",
+      "unload_minutes": 63,
+      "priority": 1,
+      "unload_math": "palletized: setup 15 + ceil(15 pallets x 2.5 min) 38 + reefer check 10 = 63 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 78,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "at_risk",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 63 = 78 min; free time 90 min, 12 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48141",
+      "carrier": "Sample Cold Chain",
+      "door": "D07",
+      "start": "17:00",
+      "end": "18:10",
+      "unload_minutes": 70,
+      "priority": 2,
+      "unload_math": "palletized: setup 15 + ceil(18 pallets x 2.5 min) 45 + reefer check 10 = 70 min",
+      "wait_minutes": 30,
+      "dwell_minutes": 115,
+      "detention_minutes": 25,
+      "detention_cost": "39.58",
+      "risk": "likely",
+      "detention_math": "dwell = check-in 15 + wait 30 + unload 70 = 115 min; over free time 90 = 25 min; cost = 25/60 h x $95.00/h = $39.58"
+    },
+    {
+      "po": "PO-48127",
+      "carrier": "Sample Cold Chain",
+      "door": "D07",
+      "start": "18:30",
+      "end": "19:43",
+      "unload_minutes": 73,
+      "priority": 3,
+      "unload_math": "palletized: setup 15 + ceil(19 pallets x 2.5 min) 48 + reefer check 10 = 73 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 88,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "at_risk",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 73 = 88 min; free time 90 min, 2 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48106",
+      "carrier": "Sample Cold Chain",
+      "door": "D08",
+      "start": "06:00",
+      "end": "06:55",
+      "unload_minutes": 55,
+      "priority": 3,
+      "unload_math": "palletized: setup 15 + ceil(12 pallets x 2.5 min) 30 + reefer check 10 = 55 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 70,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "at_risk",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 55 = 70 min; free time 90 min, 20 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48147",
+      "carrier": "Sample Cold Chain",
+      "door": "D08",
+      "start": "08:00",
+      "end": "09:10",
+      "unload_minutes": 70,
+      "priority": 2,
+      "unload_math": "palletized: setup 15 + ceil(18 pallets x 2.5 min) 45 + reefer check 10 = 70 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 85,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "at_risk",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 70 = 85 min; free time 90 min, 5 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48111",
+      "carrier": "Sample Cold Chain",
+      "door": "D08",
+      "start": "10:00",
+      "end": "10:50",
+      "unload_minutes": 50,
+      "priority": 2,
+      "unload_math": "palletized: setup 15 + ceil(10 pallets x 2.5 min) 25 + reefer check 10 = 50 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 65,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "at_risk",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 50 = 65 min; free time 90 min, 25 min to spare; cost $0.00"
+    },
+    {
+      "po": "PO-48138",
+      "carrier": "Testbed Trucking",
+      "door": "D08",
+      "start": "11:15",
+      "end": "12:30",
+      "unload_minutes": 75,
+      "priority": 1,
+      "unload_math": "palletized: setup 15 + ceil(20 pallets x 2.5 min) 50 + reefer check 10 = 75 min",
+      "wait_minutes": 15,
+      "dwell_minutes": 105,
+      "detention_minutes": 45,
+      "detention_cost": "67.50",
+      "risk": "likely",
+      "detention_math": "dwell = check-in 15 + wait 15 + unload 75 = 105 min; over free time 60 = 45 min; cost = 45/60 h x $90.00/h = $67.50"
+    },
+    {
+      "po": "PO-48109",
+      "carrier": "Acme Example Freight",
+      "door": "D08",
+      "start": "13:00",
+      "end": "13:58",
+      "unload_minutes": 58,
+      "priority": 3,
+      "unload_math": "palletized: setup 15 + ceil(13 pallets x 2.5 min) 33 + reefer check 10 = 58 min",
+      "wait_minutes": 0,
+      "dwell_minutes": 73,
+      "detention_minutes": 0,
+      "detention_cost": "0.00",
+      "risk": "ok",
+      "detention_math": "dwell = check-in 15 + wait 0 + unload 58 = 73 min; free time 120 min, 47 min to spare; cost $0.00"
+    }
+  ],
+  "unscheduled": [
+    {
+      "po": "PO-48132",
+      "carrier": "Mock Motor Lines",
+      "priority": 1,
+      "reason": "window_too_short",
+      "detail": "window 07:30-09:00 is 90 min, unload needs 96 min"
+    },
+    {
+      "po": "PO-48159",
+      "carrier": "Sample Cold Chain",
+      "priority": 1,
+      "reason": "no_labor_shift",
+      "detail": "every fitting start (4) overlaps minutes with no crew on shift"
+    },
+    {
+      "po": "PO-48105",
+      "carrier": "Testbed Trucking",
+      "priority": 2,
+      "reason": "labor_cap",
+      "detail": "5 door-free start(s) blocked by the concurrent unload limit (lower of the rule cap 6 and crews on shift)"
+    },
+    {
+      "po": "PO-48113",
+      "carrier": "Sample Cold Chain",
+      "priority": 2,
+      "reason": "doors_full",
+      "detail": "all 3 fitting start(s) on D06, D07, D08 overlap another appointment or its 15 min gap"
+    },
+    {
+      "po": "PO-48116",
+      "carrier": "Fictional Freightways",
+      "priority": 2,
+      "reason": "doors_full",
+      "detail": "all 14 fitting start(s) on D04, D05 overlap another appointment or its 15 min gap"
+    },
+    {
+      "po": "PO-48133",
+      "carrier": "Acme Example Freight",
+      "priority": 2,
+      "reason": "doors_full",
+      "detail": "all 6 fitting start(s) on D04, D05 overlap another appointment or its 15 min gap"
+    },
+    {
+      "po": "PO-48155",
+      "carrier": "Sample Cold Chain",
+      "priority": 2,
+      "reason": "no_compatible_door",
+      "detail": "needs a reefer door that takes floor-loaded loads; none of 8 doors match"
+    },
+    {
+      "po": "PO-48156",
+      "carrier": "Demo Linehaul",
+      "priority": 2,
+      "reason": "window_too_short",
+      "detail": "window 10:00-10:45 is 45 min, unload needs 85 min"
+    },
+    {
+      "po": "PO-48112",
+      "carrier": "Testbed Trucking",
+      "priority": 3,
+      "reason": "doors_full",
+      "detail": "all 3 fitting start(s) on D04 overlap another appointment or its 15 min gap"
+    },
+    {
+      "po": "PO-48122",
+      "carrier": "Testbed Trucking",
+      "priority": 3,
+      "reason": "labor_cap",
+      "detail": "8 door-free start(s) blocked by the concurrent unload limit (lower of the rule cap 6 and crews on shift)"
+    },
+    {
+      "po": "PO-48149",
+      "carrier": "Notreal Logistics",
+      "priority": 3,
+      "reason": "labor_cap",
+      "detail": "1 door-free start(s) blocked by the concurrent unload limit (lower of the rule cap 6 and crews on shift)"
+    },
+    {
+      "po": "PO-48152",
+      "carrier": "Notreal Logistics",
+      "priority": 3,
+      "reason": "doors_full",
+      "detail": "all 42 fitting start(s) on D06, D07, D08 overlap another appointment or its 15 min gap"
+    },
+    {
+      "po": "PO-48157",
+      "carrier": "Mock Motor Lines",
+      "priority": 3,
+      "reason": "outside_hours",
+      "detail": "a 40 min unload cannot fit inside both the window 22:15-23:45 and door hours (D01 06:00-22:00, D02 06:00-22:00, D03 06:00-22:00, D04 06:00-22:00, D08 06:00-22:00)"
+    },
+    {
+      "po": "PO-48158",
+      "carrier": "Imaginary Express",
+      "priority": 3,
+      "reason": "after_cutoff",
+      "detail": "earliest fitting start 19:45 is after the last allowed start 19:30"
+    },
+    {
+      "po": "PO-48160",
+      "carrier": "Testbed Trucking",
+      "priority": 3,
+      "reason": "doors_full",
+      "detail": "all 16 fitting start(s) on D04, D05 overlap another appointment or its 15 min gap"
+    }
+  ],
+  "conflicts": [],
+  "door_utilization": [
+    {
+      "door": "D01",
+      "hour": "05:00",
+      "open_minutes": 0,
+      "busy_minutes": 0,
+      "utilization_pct": null
+    },
+    {
+      "door": "D01",
+      "hour": "06:00",
+      "open_minutes": 60,
+      "busy_minutes": 60,
+      "utilization_pct": 100.0
+    },
+    {
+      "door": "D01",
+      "hour": "07:00",
+      "open_minutes": 60,
+      "busy_minutes": 18,
+      "utilization_pct": 30.0
+    },
+    {
+      "door": "D01",
+      "hour": "08:00",
+      "open_minutes": 60,
+      "busy_minutes": 35,
+      "utilization_pct": 58.3
+    },
+    {
+      "door": "D01",
+      "hour": "09:00",
+      "open_minutes": 60,
+      "busy_minutes": 30,
+      "utilization_pct": 50.0
+    },
+    {
+      "door": "D01",
+      "hour": "10:00",
+      "open_minutes": 60,
+      "busy_minutes": 35,
+      "utilization_pct": 58.3
+    },
+    {
+      "door": "D01",
+      "hour": "11:00",
+      "open_minutes": 60,
+      "busy_minutes": 53,
+      "utilization_pct": 88.3
+    },
+    {
+      "door": "D01",
+      "hour": "12:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D01",
+      "hour": "13:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D01",
+      "hour": "14:00",
+      "open_minutes": 60,
+      "busy_minutes": 60,
+      "utilization_pct": 100.0
+    },
+    {
+      "door": "D01",
+      "hour": "15:00",
+      "open_minutes": 60,
+      "busy_minutes": 40,
+      "utilization_pct": 66.7
+    },
+    {
+      "door": "D01",
+      "hour": "16:00",
+      "open_minutes": 60,
+      "busy_minutes": 43,
+      "utilization_pct": 71.7
+    },
+    {
+      "door": "D01",
+      "hour": "17:00",
+      "open_minutes": 60,
+      "busy_minutes": 50,
+      "utilization_pct": 83.3
+    },
+    {
+      "door": "D01",
+      "hour": "18:00",
+      "open_minutes": 60,
+      "busy_minutes": 15,
+      "utilization_pct": 25.0
+    },
+    {
+      "door": "D01",
+      "hour": "19:00",
+      "open_minutes": 60,
+      "busy_minutes": 60,
+      "utilization_pct": 100.0
+    },
+    {
+      "door": "D01",
+      "hour": "20:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D01",
+      "hour": "21:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D02",
+      "hour": "05:00",
+      "open_minutes": 0,
+      "busy_minutes": 0,
+      "utilization_pct": null
+    },
+    {
+      "door": "D02",
+      "hour": "06:00",
+      "open_minutes": 60,
+      "busy_minutes": 55,
+      "utilization_pct": 91.7
+    },
+    {
+      "door": "D02",
+      "hour": "07:00",
+      "open_minutes": 60,
+      "busy_minutes": 45,
+      "utilization_pct": 75.0
+    },
+    {
+      "door": "D02",
+      "hour": "08:00",
+      "open_minutes": 60,
+      "busy_minutes": 23,
+      "utilization_pct": 38.3
+    },
+    {
+      "door": "D02",
+      "hour": "09:00",
+      "open_minutes": 60,
+      "busy_minutes": 30,
+      "utilization_pct": 50.0
+    },
+    {
+      "door": "D02",
+      "hour": "10:00",
+      "open_minutes": 60,
+      "busy_minutes": 45,
+      "utilization_pct": 75.0
+    },
+    {
+      "door": "D02",
+      "hour": "11:00",
+      "open_minutes": 60,
+      "busy_minutes": 60,
+      "utilization_pct": 100.0
+    },
+    {
+      "door": "D02",
+      "hour": "12:00",
+      "open_minutes": 60,
+      "busy_minutes": 15,
+      "utilization_pct": 25.0
+    },
+    {
+      "door": "D02",
+      "hour": "13:00",
+      "open_minutes": 60,
+      "busy_minutes": 30,
+      "utilization_pct": 50.0
+    },
+    {
+      "door": "D02",
+      "hour": "14:00",
+      "open_minutes": 60,
+      "busy_minutes": 15,
+      "utilization_pct": 25.0
+    },
+    {
+      "door": "D02",
+      "hour": "15:00",
+      "open_minutes": 60,
+      "busy_minutes": 30,
+      "utilization_pct": 50.0
+    },
+    {
+      "door": "D02",
+      "hour": "16:00",
+      "open_minutes": 60,
+      "busy_minutes": 45,
+      "utilization_pct": 75.0
+    },
+    {
+      "door": "D02",
+      "hour": "17:00",
+      "open_minutes": 60,
+      "busy_minutes": 60,
+      "utilization_pct": 100.0
+    },
+    {
+      "door": "D02",
+      "hour": "18:00",
+      "open_minutes": 60,
+      "busy_minutes": 30,
+      "utilization_pct": 50.0
+    },
+    {
+      "door": "D02",
+      "hour": "19:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D02",
+      "hour": "20:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D02",
+      "hour": "21:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D03",
+      "hour": "05:00",
+      "open_minutes": 0,
+      "busy_minutes": 0,
+      "utilization_pct": null
+    },
+    {
+      "door": "D03",
+      "hour": "06:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D03",
+      "hour": "07:00",
+      "open_minutes": 60,
+      "busy_minutes": 60,
+      "utilization_pct": 100.0
+    },
+    {
+      "door": "D03",
+      "hour": "08:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D03",
+      "hour": "09:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D03",
+      "hour": "10:00",
+      "open_minutes": 60,
+      "busy_minutes": 60,
+      "utilization_pct": 100.0
+    },
+    {
+      "door": "D03",
+      "hour": "11:00",
+      "open_minutes": 60,
+      "busy_minutes": 30,
+      "utilization_pct": 50.0
+    },
+    {
+      "door": "D03",
+      "hour": "12:00",
+      "open_minutes": 60,
+      "busy_minutes": 58,
+      "utilization_pct": 96.7
+    },
+    {
+      "door": "D03",
+      "hour": "13:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D03",
+      "hour": "14:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D03",
+      "hour": "15:00",
+      "open_minutes": 60,
+      "busy_minutes": 30,
+      "utilization_pct": 50.0
+    },
+    {
+      "door": "D03",
+      "hour": "16:00",
+      "open_minutes": 60,
+      "busy_minutes": 55,
+      "utilization_pct": 91.7
+    },
+    {
+      "door": "D03",
+      "hour": "17:00",
+      "open_minutes": 60,
+      "busy_minutes": 15,
+      "utilization_pct": 25.0
+    },
+    {
+      "door": "D03",
+      "hour": "18:00",
+      "open_minutes": 60,
+      "busy_minutes": 60,
+      "utilization_pct": 100.0
+    },
+    {
+      "door": "D03",
+      "hour": "19:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D03",
+      "hour": "20:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D03",
+      "hour": "21:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D04",
+      "hour": "05:00",
+      "open_minutes": 0,
+      "busy_minutes": 0,
+      "utilization_pct": null
+    },
+    {
+      "door": "D04",
+      "hour": "06:00",
+      "open_minutes": 60,
+      "busy_minutes": 60,
+      "utilization_pct": 100.0
+    },
+    {
+      "door": "D04",
+      "hour": "07:00",
+      "open_minutes": 60,
+      "busy_minutes": 13,
+      "utilization_pct": 21.7
+    },
+    {
+      "door": "D04",
+      "hour": "08:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D04",
+      "hour": "09:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D04",
+      "hour": "10:00",
+      "open_minutes": 60,
+      "busy_minutes": 38,
+      "utilization_pct": 63.3
+    },
+    {
+      "door": "D04",
+      "hour": "11:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D04",
+      "hour": "12:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D04",
+      "hour": "13:00",
+      "open_minutes": 60,
+      "busy_minutes": 44,
+      "utilization_pct": 73.3
+    },
+    {
+      "door": "D04",
+      "hour": "14:00",
+      "open_minutes": 60,
+      "busy_minutes": 30,
+      "utilization_pct": 50.0
+    },
+    {
+      "door": "D04",
+      "hour": "15:00",
+      "open_minutes": 60,
+      "busy_minutes": 34,
+      "utilization_pct": 56.7
+    },
+    {
+      "door": "D04",
+      "hour": "16:00",
+      "open_minutes": 60,
+      "busy_minutes": 30,
+      "utilization_pct": 50.0
+    },
+    {
+      "door": "D04",
+      "hour": "17:00",
+      "open_minutes": 60,
+      "busy_minutes": 38,
+      "utilization_pct": 63.3
+    },
+    {
+      "door": "D04",
+      "hour": "18:00",
+      "open_minutes": 60,
+      "busy_minutes": 30,
+      "utilization_pct": 50.0
+    },
+    {
+      "door": "D04",
+      "hour": "19:00",
+      "open_minutes": 60,
+      "busy_minutes": 60,
+      "utilization_pct": 100.0
+    },
+    {
+      "door": "D04",
+      "hour": "20:00",
+      "open_minutes": 60,
+      "busy_minutes": 22,
+      "utilization_pct": 36.7
+    },
+    {
+      "door": "D04",
+      "hour": "21:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D05",
+      "hour": "05:00",
+      "open_minutes": 0,
+      "busy_minutes": 0,
+      "utilization_pct": null
+    },
+    {
+      "door": "D05",
+      "hour": "06:00",
+      "open_minutes": 0,
+      "busy_minutes": 0,
+      "utilization_pct": null
+    },
+    {
+      "door": "D05",
+      "hour": "07:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D05",
+      "hour": "08:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D05",
+      "hour": "09:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D05",
+      "hour": "10:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D05",
+      "hour": "11:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D05",
+      "hour": "12:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D05",
+      "hour": "13:00",
+      "open_minutes": 60,
+      "busy_minutes": 30,
+      "utilization_pct": 50.0
+    },
+    {
+      "door": "D05",
+      "hour": "14:00",
+      "open_minutes": 60,
+      "busy_minutes": 60,
+      "utilization_pct": 100.0
+    },
+    {
+      "door": "D05",
+      "hour": "15:00",
+      "open_minutes": 60,
+      "busy_minutes": 26,
+      "utilization_pct": 43.3
+    },
+    {
+      "door": "D05",
+      "hour": "16:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D05",
+      "hour": "17:00",
+      "open_minutes": 0,
+      "busy_minutes": 0,
+      "utilization_pct": null
+    },
+    {
+      "door": "D05",
+      "hour": "18:00",
+      "open_minutes": 0,
+      "busy_minutes": 0,
+      "utilization_pct": null
+    },
+    {
+      "door": "D05",
+      "hour": "19:00",
+      "open_minutes": 0,
+      "busy_minutes": 0,
+      "utilization_pct": null
+    },
+    {
+      "door": "D05",
+      "hour": "20:00",
+      "open_minutes": 0,
+      "busy_minutes": 0,
+      "utilization_pct": null
+    },
+    {
+      "door": "D05",
+      "hour": "21:00",
+      "open_minutes": 0,
+      "busy_minutes": 0,
+      "utilization_pct": null
+    },
+    {
+      "door": "D06",
+      "hour": "05:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D06",
+      "hour": "06:00",
+      "open_minutes": 60,
+      "busy_minutes": 60,
+      "utilization_pct": 100.0
+    },
+    {
+      "door": "D06",
+      "hour": "07:00",
+      "open_minutes": 60,
+      "busy_minutes": 35,
+      "utilization_pct": 58.3
+    },
+    {
+      "door": "D06",
+      "hour": "08:00",
+      "open_minutes": 60,
+      "busy_minutes": 45,
+      "utilization_pct": 75.0
+    },
+    {
+      "door": "D06",
+      "hour": "09:00",
+      "open_minutes": 60,
+      "busy_minutes": 28,
+      "utilization_pct": 46.7
+    },
+    {
+      "door": "D06",
+      "hour": "10:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D06",
+      "hour": "11:00",
+      "open_minutes": 60,
+      "busy_minutes": 60,
+      "utilization_pct": 100.0
+    },
+    {
+      "door": "D06",
+      "hour": "12:00",
+      "open_minutes": 60,
+      "busy_minutes": 35,
+      "utilization_pct": 58.3
+    },
+    {
+      "door": "D06",
+      "hour": "13:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D06",
+      "hour": "14:00",
+      "open_minutes": 60,
+      "busy_minutes": 60,
+      "utilization_pct": 100.0
+    },
+    {
+      "door": "D06",
+      "hour": "15:00",
+      "open_minutes": 60,
+      "busy_minutes": 43,
+      "utilization_pct": 71.7
+    },
+    {
+      "door": "D06",
+      "hour": "16:00",
+      "open_minutes": 60,
+      "busy_minutes": 50,
+      "utilization_pct": 83.3
+    },
+    {
+      "door": "D06",
+      "hour": "17:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D06",
+      "hour": "18:00",
+      "open_minutes": 60,
+      "busy_minutes": 45,
+      "utilization_pct": 75.0
+    },
+    {
+      "door": "D06",
+      "hour": "19:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D06",
+      "hour": "20:00",
+      "open_minutes": 0,
+      "busy_minutes": 0,
+      "utilization_pct": null
+    },
+    {
+      "door": "D06",
+      "hour": "21:00",
+      "open_minutes": 0,
+      "busy_minutes": 0,
+      "utilization_pct": null
+    },
+    {
+      "door": "D07",
+      "hour": "05:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D07",
+      "hour": "06:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D07",
+      "hour": "07:00",
+      "open_minutes": 60,
+      "busy_minutes": 30,
+      "utilization_pct": 50.0
+    },
+    {
+      "door": "D07",
+      "hour": "08:00",
+      "open_minutes": 60,
+      "busy_minutes": 23,
+      "utilization_pct": 38.3
+    },
+    {
+      "door": "D07",
+      "hour": "09:00",
+      "open_minutes": 60,
+      "busy_minutes": 60,
+      "utilization_pct": 100.0
+    },
+    {
+      "door": "D07",
+      "hour": "10:00",
+      "open_minutes": 60,
+      "busy_minutes": 40,
+      "utilization_pct": 66.7
+    },
+    {
+      "door": "D07",
+      "hour": "11:00",
+      "open_minutes": 60,
+      "busy_minutes": 38,
+      "utilization_pct": 63.3
+    },
+    {
+      "door": "D07",
+      "hour": "12:00",
+      "open_minutes": 60,
+      "busy_minutes": 60,
+      "utilization_pct": 100.0
+    },
+    {
+      "door": "D07",
+      "hour": "13:00",
+      "open_minutes": 60,
+      "busy_minutes": 3,
+      "utilization_pct": 5.0
+    },
+    {
+      "door": "D07",
+      "hour": "14:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D07",
+      "hour": "15:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D07",
+      "hour": "16:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D07",
+      "hour": "17:00",
+      "open_minutes": 60,
+      "busy_minutes": 60,
+      "utilization_pct": 100.0
+    },
+    {
+      "door": "D07",
+      "hour": "18:00",
+      "open_minutes": 60,
+      "busy_minutes": 40,
+      "utilization_pct": 66.7
+    },
+    {
+      "door": "D07",
+      "hour": "19:00",
+      "open_minutes": 60,
+      "busy_minutes": 43,
+      "utilization_pct": 71.7
+    },
+    {
+      "door": "D07",
+      "hour": "20:00",
+      "open_minutes": 0,
+      "busy_minutes": 0,
+      "utilization_pct": null
+    },
+    {
+      "door": "D07",
+      "hour": "21:00",
+      "open_minutes": 0,
+      "busy_minutes": 0,
+      "utilization_pct": null
+    },
+    {
+      "door": "D08",
+      "hour": "05:00",
+      "open_minutes": 0,
+      "busy_minutes": 0,
+      "utilization_pct": null
+    },
+    {
+      "door": "D08",
+      "hour": "06:00",
+      "open_minutes": 60,
+      "busy_minutes": 55,
+      "utilization_pct": 91.7
+    },
+    {
+      "door": "D08",
+      "hour": "07:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D08",
+      "hour": "08:00",
+      "open_minutes": 60,
+      "busy_minutes": 60,
+      "utilization_pct": 100.0
+    },
+    {
+      "door": "D08",
+      "hour": "09:00",
+      "open_minutes": 60,
+      "busy_minutes": 10,
+      "utilization_pct": 16.7
+    },
+    {
+      "door": "D08",
+      "hour": "10:00",
+      "open_minutes": 60,
+      "busy_minutes": 50,
+      "utilization_pct": 83.3
+    },
+    {
+      "door": "D08",
+      "hour": "11:00",
+      "open_minutes": 60,
+      "busy_minutes": 45,
+      "utilization_pct": 75.0
+    },
+    {
+      "door": "D08",
+      "hour": "12:00",
+      "open_minutes": 60,
+      "busy_minutes": 30,
+      "utilization_pct": 50.0
+    },
+    {
+      "door": "D08",
+      "hour": "13:00",
+      "open_minutes": 60,
+      "busy_minutes": 58,
+      "utilization_pct": 96.7
+    },
+    {
+      "door": "D08",
+      "hour": "14:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D08",
+      "hour": "15:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D08",
+      "hour": "16:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D08",
+      "hour": "17:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D08",
+      "hour": "18:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D08",
+      "hour": "19:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D08",
+      "hour": "20:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    },
+    {
+      "door": "D08",
+      "hour": "21:00",
+      "open_minutes": 60,
+      "busy_minutes": 0,
+      "utilization_pct": 0.0
+    }
+  ],
+  "labor_by_hour": [
+    {
+      "hour": "05:00",
+      "crew_minutes_available": 0,
+      "crew_minutes_used": 0,
+      "peak_concurrent": 0,
+      "limit": 0
+    },
+    {
+      "hour": "06:00",
+      "crew_minutes_available": 300,
+      "crew_minutes_used": 290,
+      "peak_concurrent": 5,
+      "limit": 5
+    },
+    {
+      "hour": "07:00",
+      "crew_minutes_available": 300,
+      "crew_minutes_used": 201,
+      "peak_concurrent": 4,
+      "limit": 5
+    },
+    {
+      "hour": "08:00",
+      "crew_minutes_available": 300,
+      "crew_minutes_used": 186,
+      "peak_concurrent": 5,
+      "limit": 5
+    },
+    {
+      "hour": "09:00",
+      "crew_minutes_available": 300,
+      "crew_minutes_used": 158,
+      "peak_concurrent": 3,
+      "limit": 5
+    },
+    {
+      "hour": "10:00",
+      "crew_minutes_available": 300,
+      "crew_minutes_used": 268,
+      "peak_concurrent": 5,
+      "limit": 5
+    },
+    {
+      "hour": "11:00",
+      "crew_minutes_available": 300,
+      "crew_minutes_used": 286,
+      "peak_concurrent": 5,
+      "limit": 5
+    },
+    {
+      "hour": "12:00",
+      "crew_minutes_available": 300,
+      "crew_minutes_used": 198,
+      "peak_concurrent": 5,
+      "limit": 5
+    },
+    {
+      "hour": "13:00",
+      "crew_minutes_available": 300,
+      "crew_minutes_used": 165,
+      "peak_concurrent": 4,
+      "limit": 5
+    },
+    {
+      "hour": "14:00",
+      "crew_minutes_available": 240,
+      "crew_minutes_used": 225,
+      "peak_concurrent": 4,
+      "limit": 4
+    },
+    {
+      "hour": "15:00",
+      "crew_minutes_available": 240,
+      "crew_minutes_used": 203,
+      "peak_concurrent": 4,
+      "limit": 4
+    },
+    {
+      "hour": "16:00",
+      "crew_minutes_available": 240,
+      "crew_minutes_used": 223,
+      "peak_concurrent": 4,
+      "limit": 4
+    },
+    {
+      "hour": "17:00",
+      "crew_minutes_available": 240,
+      "crew_minutes_used": 223,
+      "peak_concurrent": 4,
+      "limit": 4
+    },
+    {
+      "hour": "18:00",
+      "crew_minutes_available": 240,
+      "crew_minutes_used": 220,
+      "peak_concurrent": 4,
+      "limit": 4
+    },
+    {
+      "hour": "19:00",
+      "crew_minutes_available": 240,
+      "crew_minutes_used": 163,
+      "peak_concurrent": 3,
+      "limit": 4
+    },
+    {
+      "hour": "20:00",
+      "crew_minutes_available": 240,
+      "crew_minutes_used": 22,
+      "peak_concurrent": 1,
+      "limit": 4
+    },
+    {
+      "hour": "21:00",
+      "crew_minutes_available": 240,
+      "crew_minutes_used": 0,
+      "peak_concurrent": 0,
+      "limit": 4
+    }
+  ],
+  "whatif": [
+    {
+      "scenario": "baseline",
+      "description": "inputs as given",
+      "requests": 60,
+      "scheduled": 45,
+      "unscheduled": 15,
+      "scheduled_by_priority": {
+        "1": 12,
+        "2": 22,
+        "3": 11
+      },
+      "detention_total": "946.16",
+      "likely_detention": 17,
+      "last_end": "20:22",
+      "utilization_pct": 42.1
+    },
+    {
+      "scenario": "add_door",
+      "description": "add door NEW1 (both, pallet/floor, 05:00-22:00)",
+      "requests": 60,
+      "scheduled": 49,
+      "unscheduled": 11,
+      "scheduled_by_priority": {
+        "1": 12,
+        "2": 25,
+        "3": 12
+      },
+      "detention_total": "1729.16",
+      "likely_detention": 23,
+      "last_end": "20:43",
+      "utilization_pct": 40.8
+    },
+    {
+      "scenario": "extend_hours",
+      "description": "extend door close, last start and latest shift by 120 min",
+      "requests": 60,
+      "scheduled": 48,
+      "unscheduled": 12,
+      "scheduled_by_priority": {
+        "1": 12,
+        "2": 23,
+        "3": 13
+      },
+      "detention_total": "1622.49",
+      "likely_detention": 20,
+      "last_end": "20:45",
+      "utilization_pct": 39.6
+    }
+  ]
+}

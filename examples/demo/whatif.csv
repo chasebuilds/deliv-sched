@@ -1,0 +1,4 @@
+scenario,description,requests,scheduled,unscheduled,scheduled_p1,scheduled_p2,scheduled_p3,detention_total,likely_detention,last_end,utilization_pct
+baseline,inputs as given,60,45,15,12,22,11,946.16,17,20:22,42.1
+add_door,"add door NEW1 (both, pallet/floor, 05:00-22:00)",60,49,11,12,25,12,1729.16,23,20:43,40.8
+extend_hours,"extend door close, last start and latest shift by 120 min",60,48,12,12,23,13,1622.49,20,20:45,39.6

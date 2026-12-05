@@ -1,0 +1,9 @@
+What-if comparison
+scenario      scheduled  P1  P2  P3  detention  likely  last end  util %
+baseline      45/60      12  22  11  $946.16    17      20:22     42.1
+add_door      49/60      12  25  12  $1,729.16  23      20:43     40.8
+extend_hours  48/60      12  23  13  $1,622.49  20      20:45     39.6
+
+  baseline: inputs as given
+  add_door: add door NEW1 (both, pallet/floor, 05:00-22:00)
+  extend_hours: extend door close, last start and latest shift by 120 min

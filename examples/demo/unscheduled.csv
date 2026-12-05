@@ -1,0 +1,16 @@
+po,carrier,priority,reason,detail
+PO-48132,Mock Motor Lines,1,window_too_short,"window 07:30-09:00 is 90 min, unload needs 96 min"
+PO-48159,Sample Cold Chain,1,no_labor_shift,every fitting start (4) overlaps minutes with no crew on shift
+PO-48105,Testbed Trucking,2,labor_cap,5 door-free start(s) blocked by the concurrent unload limit (lower of the rule cap 6 and crews on shift)
+PO-48113,Sample Cold Chain,2,doors_full,"all 3 fitting start(s) on D06, D07, D08 overlap another appointment or its 15 min gap"
+PO-48116,Fictional Freightways,2,doors_full,"all 14 fitting start(s) on D04, D05 overlap another appointment or its 15 min gap"
+PO-48133,Acme Example Freight,2,doors_full,"all 6 fitting start(s) on D04, D05 overlap another appointment or its 15 min gap"
+PO-48155,Sample Cold Chain,2,no_compatible_door,needs a reefer door that takes floor-loaded loads; none of 8 doors match
+PO-48156,Demo Linehaul,2,window_too_short,"window 10:00-10:45 is 45 min, unload needs 85 min"
+PO-48112,Testbed Trucking,3,doors_full,all 3 fitting start(s) on D04 overlap another appointment or its 15 min gap
+PO-48122,Testbed Trucking,3,labor_cap,8 door-free start(s) blocked by the concurrent unload limit (lower of the rule cap 6 and crews on shift)
+PO-48149,Notreal Logistics,3,labor_cap,1 door-free start(s) blocked by the concurrent unload limit (lower of the rule cap 6 and crews on shift)
+PO-48152,Notreal Logistics,3,doors_full,"all 42 fitting start(s) on D06, D07, D08 overlap another appointment or its 15 min gap"
+PO-48157,Mock Motor Lines,3,outside_hours,"a 40 min unload cannot fit inside both the window 22:15-23:45 and door hours (D01 06:00-22:00, D02 06:00-22:00, D03 06:00-22:00, D04 06:00-22:00, D08 06:00-22:00)"
+PO-48158,Imaginary Express,3,after_cutoff,earliest fitting start 19:45 is after the last allowed start 19:30
+PO-48160,Testbed Trucking,3,doors_full,"all 16 fitting start(s) on D04, D05 overlap another appointment or its 15 min gap"

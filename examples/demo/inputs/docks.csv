@@ -1,0 +1,9 @@
+door,type,palletized,floor_loaded,open,close
+D01,dry,yes,no,06:00,22:00
+D02,dry,yes,no,06:00,22:00
+D03,dry,yes,no,06:00,22:00
+D04,dry,yes,yes,06:00,22:00
+D05,dry,no,yes,07:00,17:00
+D06,reefer,yes,no,05:00,20:00
+D07,reefer,yes,no,05:00,20:00
+D08,both,yes,no,06:00,22:00

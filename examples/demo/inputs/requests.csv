@@ -1,0 +1,61 @@
+po,carrier,window_start,window_end,load_type,pallets,cases,reefer,priority
+PO-48101,Acme Example Freight,06:00,08:00,palletized,16,0,yes,3
+PO-48102,Fictional Freightways,09:30,11:30,palletized,9,0,no,2
+PO-48103,Imaginary Express,15:30,17:00,palletized,28,0,no,2
+PO-48104,Testbed Trucking,16:30,18:00,floor,0,1200,no,2
+PO-48105,Testbed Trucking,15:30,18:00,palletized,30,0,no,2
+PO-48106,Sample Cold Chain,06:00,08:30,palletized,12,0,yes,3
+PO-48107,Notreal Logistics,09:30,12:00,palletized,24,0,no,1
+PO-48108,Sample Cold Chain,09:00,12:00,palletized,24,0,yes,1
+PO-48109,Acme Example Freight,13:00,16:00,palletized,13,0,yes,3
+PO-48110,Imaginary Express,15:30,19:30,palletized,24,0,no,1
+PO-48111,Sample Cold Chain,10:00,11:30,palletized,10,0,yes,2
+PO-48112,Testbed Trucking,06:00,08:00,floor,0,1500,no,3
+PO-48113,Sample Cold Chain,07:00,08:30,palletized,24,0,yes,2
+PO-48114,Mock Motor Lines,07:30,12:30,palletized,11,0,yes,2
+PO-48115,Acme Example Freight,16:00,19:00,palletized,30,0,no,2
+PO-48116,Fictional Freightways,14:30,18:30,floor,0,1800,no,2
+PO-48117,Fictional Freightways,06:00,07:30,palletized,23,0,no,3
+PO-48118,Fictional Freightways,14:00,15:30,palletized,19,0,yes,2
+PO-48119,Mock Motor Lines,14:30,19:30,floor,0,1100,no,1
+PO-48120,Imaginary Express,13:30,16:00,floor,0,2400,no,1
+PO-48121,Sample Cold Chain,10:00,15:00,palletized,28,0,yes,2
+PO-48122,Testbed Trucking,16:30,19:30,palletized,21,0,no,3
+PO-48123,Mock Motor Lines,11:30,13:00,palletized,23,0,no,3
+PO-48124,Notreal Logistics,06:30,08:30,palletized,21,0,no,3
+PO-48125,Fictional Freightways,10:00,11:30,palletized,24,0,no,2
+PO-48126,Acme Example Freight,08:30,11:30,palletized,13,0,yes,1
+PO-48127,Sample Cold Chain,18:30,21:30,palletized,19,0,yes,3
+PO-48128,Testbed Trucking,07:00,10:00,palletized,18,0,no,2
+PO-48129,Imaginary Express,08:00,10:30,palletized,8,0,no,3
+PO-48130,Testbed Trucking,09:30,11:00,palletized,8,0,no,1
+PO-48131,Fictional Freightways,18:30,22:30,floor,0,2300,no,2
+PO-48132,Mock Motor Lines,07:30,09:00,floor,0,1900,no,1
+PO-48133,Acme Example Freight,14:00,16:00,floor,0,1600,no,2
+PO-48134,Imaginary Express,16:00,20:00,palletized,24,0,no,3
+PO-48135,Notreal Logistics,18:00,21:00,palletized,8,0,yes,2
+PO-48136,Demo Linehaul,13:30,16:00,palletized,12,0,no,2
+PO-48137,Mock Motor Lines,15:30,20:30,palletized,24,0,no,3
+PO-48138,Testbed Trucking,11:00,12:30,palletized,20,0,yes,1
+PO-48139,Mock Motor Lines,14:00,17:00,palletized,11,0,no,2
+PO-48140,Notreal Logistics,06:00,09:00,palletized,16,0,no,2
+PO-48141,Sample Cold Chain,16:30,20:30,palletized,18,0,yes,2
+PO-48142,Demo Linehaul,07:30,09:30,palletized,11,0,yes,2
+PO-48143,Sample Cold Chain,15:30,17:30,palletized,22,0,yes,1
+PO-48144,Notreal Logistics,14:00,18:00,palletized,28,0,no,1
+PO-48145,Testbed Trucking,16:30,20:30,palletized,20,0,no,2
+PO-48146,Fictional Freightways,13:00,16:00,floor,0,600,no,1
+PO-48147,Sample Cold Chain,08:00,09:30,palletized,18,0,yes,2
+PO-48148,Fictional Freightways,10:30,12:00,palletized,27,0,no,2
+PO-48149,Notreal Logistics,07:30,11:30,palletized,11,0,yes,3
+PO-48150,Fictional Freightways,06:00,07:30,palletized,25,0,no,2
+PO-48151,Acme Example Freight,11:00,13:30,palletized,24,0,no,3
+PO-48152,Notreal Logistics,06:00,11:00,palletized,30,0,yes,3
+PO-48153,Sample Cold Chain,12:00,13:30,palletized,15,0,yes,1
+PO-48154,Sample Cold Chain,07:30,12:30,palletized,8,0,yes,2
+PO-48155,Sample Cold Chain,08:00,12:00,floor,0,1200,yes,2
+PO-48156,Demo Linehaul,10:00,10:45,palletized,28,0,no,2
+PO-48157,Mock Motor Lines,22:15,23:45,palletized,10,0,no,3
+PO-48158,Imaginary Express,19:45,21:30,palletized,12,0,no,3
+PO-48159,Sample Cold Chain,05:00,06:15,palletized,10,0,yes,1
+PO-48160,Testbed Trucking,13:30,17:30,floor,0,2400,no,3
